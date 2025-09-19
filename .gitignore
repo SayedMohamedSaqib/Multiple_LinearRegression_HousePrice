@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+.env/
+ECHO is on.
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+ECHO is on.
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+ECHO is on.
+# System files
+.DS_Store
+Thumbs.db
